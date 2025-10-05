@@ -1,0 +1,24 @@
+body{
+    background-color: rgba(220, 137, 4, 0.954);
+     background-size: cover;      /* makes it fit the whole screen */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat;/* avoids tiling */
+  height: 100vh;               /* full viewport height */
+  margin: 0;
+  
+  padding-top: 20px;
+  margin-top: 50px;
+}
+.services{
+   background-color: rgb(105, 105, 7);
+}
+img{
+   width: 30%;
+   height: 100%;
+   border-radius: 20px 20px 0 0;
+   margin-top: 50px;
+   margin-left: 20px;
+}
+.cars{
+   border-color: black;
+}
